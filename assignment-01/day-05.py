@@ -1,5 +1,5 @@
-# Question 9: Calculate a number's factorial and digit sum, then check divisibility.
-# Approach: Build the factorial and sum from 1 through n, then test the remainder.
+# Question 9: Calculate the factorial and sum from 1 to n, then check divisibility.
+# Approach: Multiply for the factorial, add the terms, then test the remainder.
 
 #num9
 n = int(input("Enter one number"))
